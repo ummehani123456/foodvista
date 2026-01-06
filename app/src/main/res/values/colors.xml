@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF6B6B</color>
+    <color name="primary_dark">#FF4757</color>
+    <color name="primary_light">#FF8E53</color>
+    <color name="secondary">#4ECDC4</color>
+    <color name="secondary_dark">#45B7AF</color>
+    <color name="accent">#FFE66D</color>
+
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="success">#06D6A0</color>
+    <color name="warning">#FFD166</color>
+    <color name="error">#EF476F</color>
+    <color name="info">#118AB2</color>
+
+    <color name="breakfast">#FFD166</color>
+    <color name="lunch">#06D6A0</color>
+    <color name="dinner">#118AB2</color>
+    <color name="snack">#EF476F</color>
+    <color name="dessert">#9D4EDD</color>
+    <color name="beverage">#00BBF9</color>
+    <color name="fruit">#FF9E6D</color>
+    <color name="vegetable">#90BE6D</color>
+    <color name="protein">#F8961E</color>
+    <color name="carb">#577590</color>
+</resources>
